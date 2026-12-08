@@ -35,7 +35,7 @@ export function makeModel(data, legacy, zones) {
   const wished = new Set([...wish, rotation]);
   for (const id of wished) if (dex.get(id)?.parent) wished.add(dex.get(id).parent);
   const albumMembers = new Set(data.albums.flatMap(a=>Object.keys(a.members).map(Number)));
-  return {data,dex,find,zones,oldPokemon,oldTasks,questTasks,wished,albumMembers};
+  return {data,dex,find,zones,legacy,oldPokemon,oldTasks,questTasks,wished,albumMembers};
 }
 
 const validTask = id => /^(?:[cpsm]-\d{1,2}-\d{1,2}|(?:catch|shiny)-\d{1,4}-[a-z0-9-]+|evo-\d{1,4}|visit-[a-z0-9-]+|area|picnic|mini-[a-z0-9-]+)$/.test(id);

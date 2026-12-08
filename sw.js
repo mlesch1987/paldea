@@ -1,4 +1,4 @@
-const core = 'paldea-chronistin-app-3.0.0';
+const core = 'paldea-chronistin-app-3.0.1';
 const media = 'paldea-chronistin-bilder-3';
 const shell = ['./','./index.html','./stil.css','./app.js','./logik.js','./geschichte.js','./daten.json',
   './zonen.json','./legacy.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
